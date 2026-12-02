@@ -1,2 +1,3 @@
-# open-source-discovery-platform
-An open-source platform for developers to upload and share open source projects for others to contribute to.
+# Open Source Discovery Platform
+
+An open source platform where maintainers list projects that need help, and developers find projects and beginner-friendly issues to contribute to.
