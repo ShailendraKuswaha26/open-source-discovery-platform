@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://open-source-discovery-platform.example.com"),
   title: "Open Source Discovery Platform",
   description: "Find open source projects that need help, and beginner-friendly tasks to start with.",
 };
